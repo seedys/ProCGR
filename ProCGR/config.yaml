@@ -1,17 +1,19 @@
-
 Caltech101-7:
+  rho: 0.5
   k_contrast: 100
   alpha: 10
   gamma: -4
   beta: -2
 
 Handwritten:
+  rho: 0.5
   k_contrast: 50
   alpha: 10
   gamma: -4
   beta: -1
 
 BBCSport:
+  rho: 0.5
   k_contrast: 10
   alpha: 20
   gamma: -4
@@ -22,12 +24,14 @@ Movies:
   gama: -1
 
 Reuters:
+  rho: 0.5
   k_contrast: 500
   alpha: 10
   gamma: -4
   beta: -1
 
 WebKB:
+  rho: 0.5
   k_contrast: 500
   alpha: 10
   gamma: -4
